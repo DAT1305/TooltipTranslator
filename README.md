@@ -10,7 +10,7 @@ Auto-translate Unreal Editor tooltips using Google Translate API. Perfect for no
 
 ## Demo
 
-https://github.com/DAT1305/TooltipTranslator/assets/demo.mp4
+https://github.com/DAT1305/TooltipTranslator/raw/main/demo.mp4
 
 ## Features
 
